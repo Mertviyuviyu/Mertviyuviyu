@@ -1,5 +1,5 @@
 - 👋 Hi, I am Mustafa Mert Gülhan
-- 📚 I am a junior CS student at Bilkent University
+- 📚 I am a senior CS student at Bilkent University
 - 📫 How to reach me: mustafamertgulhan@gmail.com
 
 
